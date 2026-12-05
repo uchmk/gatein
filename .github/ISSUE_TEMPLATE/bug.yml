@@ -1,0 +1,34 @@
+name: 不具合の報告
+description: 動かない・表示がおかしいなど
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **利用キー・加入者番号・暗証番号・P-ARS 番号・ログイン情報・ログをそのまま貼らないでください。** Issue は誰でも見られます。
+  - type: input
+    id: version
+    attributes:
+      label: バージョン
+      description: 設定 → このアプリについて に出ています
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きたか
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現の手順
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動き
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: スクリーンショット
+      description: 個人情報が写っていないか確かめてから貼ってください

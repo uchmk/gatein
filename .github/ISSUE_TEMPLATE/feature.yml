@@ -1,0 +1,14 @@
+name: 要望
+description: 機能の追加・改善の提案
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: ほしいもの
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 理由・使う場面
