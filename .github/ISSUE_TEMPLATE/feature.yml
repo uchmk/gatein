@@ -1,5 +1,5 @@
-name: 要望
-description: 機能の追加・改善の提案
+name: 機能の要望
+description: ほしい機能・改善の提案など
 labels: [enhancement]
 body:
   - type: textarea
