@@ -6,8 +6,8 @@
 
 ## 必要なもの
 
-- Windows 10 / 11
-- JRA-VAN Data Lab. の契約と JV-Link（データの取得）
+- Windows 10 / 11（64 ビット版）
+- [JRA-VAN Data Lab.](https://jra-van.jp/dlb/) の契約と [JV-Link](https://jra-van.jp/dlb/dlrt_web.html)（データの取得）
 - 投票を使う場合は、即PAT などの投票サービスの契約
 - 投票を使う場合は、[IPATGOX](https://jra-van.jp/dlb/sft/lib/ipatgox.html)（`ipatgo.exe`。別途入手してください。標準の置き場所は `C:\umagen\ipatgo\ipatgo.exe`）
 
