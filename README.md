@@ -13,7 +13,7 @@
 
 ## 初回の使い方
 
-1. [Releases](../../releases) から zip を取り、好きなフォルダに展開します。`gatein.exe` と `jvbridge.exe` は同じフォルダに置いたままにしてください。
+1. [Releases](../../releases) から zip を取り、好きなフォルダに展開します。`gatein.exe`・`jvbridge.exe`・`jvbridge64.exe` は同じフォルダに置いたままにしてください（JV-Link の 32 ビット版と 64 ビット版のどちらにも使います）。
 2. JV-Link を入れて、JV-Link の設定で JRA-VAN の利用キーを登録します。
 3. `gatein.exe` を起動し、利用条件を読んで同意します。
 4. 「出馬表」タブの「データを取り込む」で、JRA-VAN からデータを取り込みます。
