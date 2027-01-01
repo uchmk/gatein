@@ -2,7 +2,7 @@
 
 中央競馬の出馬表・オッズ・分析と、馬券の購入（手動・自動投票）を補助する Windows 用のソフトウェアです。
 
-- ダウンロード: [JRA-VAN の GateIn のページ](https://jra-van.jp/dlb/sft/lib/gatein.html)（このリポジトリの [Releases](../../releases) にも zip を置いています）
+- ダウンロード: [JRA-VAN の GateIn のページ](https://jra-van.jp/dlb/sft/lib/gatein.html)（このリポジトリの [Releases](../../releases) にも zip を置いています。JRA-VAN のページは反映に日がかかるので、Releases のほうが新しいことがあります）
 - 不具合の報告・要望: [Issues](../../issues)
 
 ソースコードは公開していません。
