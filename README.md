@@ -2,19 +2,24 @@
 
 中央競馬の出馬表・オッズ・分析と、馬券の購入（手動・自動投票）を補助する Windows 用のソフトウェアです。
 
-このリポジトリは、不具合の報告・要望（Issues）と配布（Releases）のためのものです。ソースコードは公開していません。
+- ダウンロード: [JRA-VAN の GateIn のページ](https://jra-van.jp/dlb/sft/lib/gatein.html)（このリポジトリの [Releases](../../releases) にも zip を置いています）
+- 不具合の報告・要望: [Issues](../../issues)
+
+ソースコードは公開していません。
 
 ## 必要なもの
 
 - Windows 10 / 11（64 ビット版）
+- メモリー：8GB以上を推奨。4GBでは動作が遅くなったり、起動できなかったりすることがあります。
 - [JRA-VAN Data Lab.](https://jra-van.jp/dlb/) の契約と [JV-Link](https://jra-van.jp/dlb/dlrt_web.html)（データの取得）
 - 投票を使う場合は、即PAT などの投票サービスの契約
 - 投票を使う場合は、[IPATGOX](https://jra-van.jp/dlb/sft/lib/ipatgox.html)（`ipatgo.exe`。別途入手してください。標準の置き場所は `C:\umagen\ipatgo\ipatgo.exe`）
 
 ## 初回の使い方
 
-1. [Releases](../../releases) から zip を取り、好きなフォルダに展開します。`gatein.exe`・`jvbridge.exe`・`jvbridge64.exe` は同じフォルダに置いたままにしてください（JV-Link の 32 ビット版と 64 ビット版のどちらにも使います）。
+1. [JRA-VAN の GateIn のページ](https://jra-van.jp/dlb/sft/lib/gatein.html)から zip を取り、好きなフォルダに展開します。`gatein.exe`・`jvbridge.exe`・`jvbridge64.exe` は同じフォルダに置いたままにしてください（JV-Link の 32 ビット版と 64 ビット版のどちらにも使います）。
 2. JV-Link を入れて、JV-Link の設定で JRA-VAN の利用キーを登録します。
+   - 1 つの利用キーは、32 ビット版と 64 ビット版の JV-Link のどちらか片方だけに登録できます。GateIn はどちらでも動きます。
 3. `gatein.exe` を起動し、利用条件を読んで同意します。
 4. 「出馬表」タブの「データを取り込む」で、JRA-VAN からデータを取り込みます。
    - 初回は全期間（1986 年〜）を取るので、数時間かかり、C: に数十 GB の空きが要ることがあります。
@@ -26,6 +31,10 @@
    - **実際のお金を使います。送信すると取り消せません。** 初めは少額で試してください。
 
 データと設定は `%APPDATA%\gatein` に置かれます。
+
+## 新しい版にするとき
+
+GateIn を閉じ、上と同じページから取った新しい zip の中身を、同じフォルダに上書きします。データと設定は残ります。利用条件が変わった版では、最初の起動でもう一度同意をお願いします。
 
 ## 利用条件・免責
 
