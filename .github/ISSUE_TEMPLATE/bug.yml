@@ -28,6 +28,11 @@ body:
     attributes:
       label: 期待した動き
   - type: textarea
+    id: env
+    attributes:
+      label: 動作環境
+      description: GateIn の「不具合を報告する」から開くと、自動で入ります（0.4.0 から）。載せたくない行は消してください。設定 → このアプリについて の「動作環境をコピー」でも貼れます
+  - type: textarea
     id: screenshot
     attributes:
       label: スクリーンショット
